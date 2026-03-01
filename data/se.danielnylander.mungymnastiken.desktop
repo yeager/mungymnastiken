@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Mouth Gym
+Name[sv]=Mungymnastiken
+GenericName=Mouth Gym
+Comment=Oral motor exercises for speech and verbal dyspraxia
+Comment[sv]=Oralmotoriska övningar för tal och verbal dyspraxi
+Exec=mungymnastiken
+Icon=se.danielnylander.mungymnastiken
+Terminal=false
+Categories=GNOME;GTK;Education;Accessibility;Autismappar
+Keywords=autism;dyspraxia;speech;therapy;accessibility;children;
+Keywords[sv]=autism;dyspraxi;tal;terapi;tillgänglighet;barn;
