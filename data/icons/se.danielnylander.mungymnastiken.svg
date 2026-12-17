@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="16" fill="#3584e4"/><text x="64" y="80" text-anchor="middle" font-size="48" fill="white">🗣️</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Oral motor exercise</title>
+  <defs><linearGradient id="background" x2="0" y2="1"><stop stop-color="#f17e96"/><stop offset="1" stop-color="#be3d64"/></linearGradient></defs>
+  <rect x="8" y="12" width="112" height="110" rx="25" fill="#be3d64"/>
+  <rect x="8" y="6" width="112" height="110" rx="25" fill="url(#background)"/>
+  <path d="M24 64q19-29 40-12 21-17 40 12-18 29-40 29T24 64Z" fill="#fff0ee"/><path d="M29 64q35-14 70 0-35 22-70 0Z" fill="#742441"/><path d="M45 67q19-11 38 0v9q-19 18-38 0Z" fill="#ff9ab0"/><path d="M64 65v12" stroke="#d35078" stroke-width="3" stroke-linecap="round"/><path d="m35 30 3-9 3 9 9 3-9 3-3 9-3-9-9-3Z" fill="#ffe491"/>
+</svg>

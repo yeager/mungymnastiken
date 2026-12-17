@@ -15,3 +15,7 @@ mungymnastiken = "mungymnastiken.main:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/se.danielnylander.mungymnastiken.svg"]
+"share/applications" = ["data/se.danielnylander.mungymnastiken.desktop"]
